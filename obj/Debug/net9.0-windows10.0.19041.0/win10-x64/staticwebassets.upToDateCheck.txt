@@ -1,0 +1,10 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\images\College.jpg
+wwwroot\images\student1.jpg
+wwwroot\index.html
+C:\Users\ACER\source\repos\Workshop 7\wwwroot\css\app.css
+C:\Users\ACER\source\repos\Workshop 7\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Users\ACER\source\repos\Workshop 7\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Users\ACER\source\repos\Workshop 7\wwwroot\index.html
